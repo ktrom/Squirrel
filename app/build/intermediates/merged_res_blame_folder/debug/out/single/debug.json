@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.squirreled.app-merged_res-67:/mipmap-anydpi_ic_launcher.png.flat",
+        "source": "com.squirreled.app-main-69:/mipmap-anydpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.squirreled.app-merged_res-67:/mipmap-anydpi_ic_launcher_round.png.flat",
+        "source": "com.squirreled.app-main-69:/mipmap-anydpi/ic_launcher_round.png"
+    }
+]
