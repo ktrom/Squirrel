@@ -8,7 +8,13 @@ import kotlinx.coroutines.flow.flow
 import kotlinx.coroutines.flow.first
 
 class FakeItemRepository(private val itemDao: ItemDao) : ItemRepository {
-    override fun getAllItems(): Flow<List<Item>> = itemDao.getAllItems()
+    override fun getAllItems(): Flow<List<Item>> = flow {
+        emit(listOf(
+            Item(id = 1, name = "Item 1", description = "Description 1", category = "General"),
+            Item(id = 2, name = "Item 2", description = "Description 2", category = "General"),
+            Item(id = 3, name = "Item 3", description = "Description 3", category = "General")
+        ))
+    }
 
     override fun searchItems(query: String): Flow<List<Item>> = flow {
         val items = itemDao.getAllItems().first()
